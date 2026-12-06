@@ -15,7 +15,7 @@ No cables, channels or power are needed on the connector itself, and it never ti
 
 ## How it stays cheap
 
-Unchanged from the original: inventories are rescanned only after a watched block changes or a chunk loads/unloads,
+Inventories are rescanned only after a watched block changes or a chunk loads/unloads,
 and a `BlockEntity#setChanged` hook marks just the changed inventory for a single re-read the next time something
 asks. Item totals are cached.
 
