@@ -1,4 +1,4 @@
-package net.ledok.universalinventoryconnector.storage;
+package net.minecatr.universalinventoryconnector.storage;
 
 import java.util.ArrayList;
 import java.util.IdentityHashMap;
@@ -28,7 +28,7 @@ import net.neoforged.neoforge.event.level.LevelEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
 
-import net.ledok.universalinventoryconnector.Config;
+import net.minecatr.universalinventoryconnector.Config;
 
 /**
  * Per-level lookup from block position to the connectors that care about it. This is what replaces ticking: every

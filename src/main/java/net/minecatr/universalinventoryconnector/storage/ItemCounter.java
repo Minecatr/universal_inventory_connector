@@ -1,4 +1,4 @@
-package net.ledok.universalinventoryconnector.storage;
+package net.minecatr.universalinventoryconnector.storage;
 
 import it.unimi.dsi.fastutil.objects.Object2LongLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2LongMap;

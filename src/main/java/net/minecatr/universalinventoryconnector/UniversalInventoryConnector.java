@@ -1,4 +1,4 @@
-package net.ledok.universalinventoryconnector;
+package net.minecatr.universalinventoryconnector;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -27,9 +27,9 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-import net.ledok.universalinventoryconnector.block.InventoryConnectorBlock;
-import net.ledok.universalinventoryconnector.block.InventoryConnectorBlockEntity;
-import net.ledok.universalinventoryconnector.storage.ConnectorIndex;
+import net.minecatr.universalinventoryconnector.block.InventoryConnectorBlock;
+import net.minecatr.universalinventoryconnector.block.InventoryConnectorBlockEntity;
+import net.minecatr.universalinventoryconnector.storage.ConnectorIndex;
 
 @Mod(UniversalInventoryConnector.MOD_ID)
 public class UniversalInventoryConnector {

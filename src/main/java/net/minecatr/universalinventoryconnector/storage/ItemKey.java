@@ -1,4 +1,4 @@
-package net.ledok.universalinventoryconnector.storage;
+package net.minecatr.universalinventoryconnector.storage;
 
 import net.minecraft.world.item.ItemStack;
 

@@ -1,7 +1,7 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
 license = "${mod_license}"
-issueTrackerURL = "https://github.com/ledokua/universal_inventory_connector/issues"
+issueTrackerURL = "https://github.com/Minecatr/universal_inventory_connector/issues"
 
 [[mods]]
 modId = "${mod_id}"

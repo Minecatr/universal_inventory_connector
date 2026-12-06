@@ -1,4 +1,4 @@
-package net.ledok.universalinventoryconnector.storage;
+package net.minecatr.universalinventoryconnector.storage;
 
 import java.util.ArrayDeque;
 import java.util.LinkedHashMap;
@@ -19,10 +19,10 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.ChestType;
 import net.neoforged.neoforge.capabilities.Capabilities;
 
-import net.ledok.universalinventoryconnector.Config;
-import net.ledok.universalinventoryconnector.ModTags;
-import net.ledok.universalinventoryconnector.storage.ConnectorIndex.Kind;
-import net.ledok.universalinventoryconnector.storage.ConnectorIndex.Watch;
+import net.minecatr.universalinventoryconnector.Config;
+import net.minecatr.universalinventoryconnector.ModTags;
+import net.minecatr.universalinventoryconnector.storage.ConnectorIndex.Kind;
+import net.minecatr.universalinventoryconnector.storage.ConnectorIndex.Watch;
 
 /**
  * Everything a connector knows about the inventories around it: which ones are connected (topology) and what they

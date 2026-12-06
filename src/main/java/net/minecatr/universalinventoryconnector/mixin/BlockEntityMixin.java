@@ -1,4 +1,4 @@
-package net.ledok.universalinventoryconnector.mixin;
+package net.minecatr.universalinventoryconnector.mixin;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -10,7 +10,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
-import net.ledok.universalinventoryconnector.storage.ConnectorIndex;
+import net.minecatr.universalinventoryconnector.storage.ConnectorIndex;
 
 /**
  * Inventory change notification. The static overload is what both {@code BlockEntity#setChanged()} and hoppers call,

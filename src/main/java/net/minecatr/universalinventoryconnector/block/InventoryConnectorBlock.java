@@ -1,4 +1,4 @@
-package net.ledok.universalinventoryconnector.block;
+package net.minecatr.universalinventoryconnector.block;
 
 import java.util.List;
 

@@ -1,12 +1,12 @@
-package net.ledok.universalinventoryconnector.block;
+package net.minecatr.universalinventoryconnector.block;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
-import net.ledok.universalinventoryconnector.UniversalInventoryConnector;
-import net.ledok.universalinventoryconnector.storage.ConnectorHandler;
-import net.ledok.universalinventoryconnector.storage.InventorySet;
+import net.minecatr.universalinventoryconnector.UniversalInventoryConnector;
+import net.minecatr.universalinventoryconnector.storage.ConnectorHandler;
+import net.minecatr.universalinventoryconnector.storage.InventorySet;
 
 /**
  * Finds the inventories around it (the way Tom's Storage' inventory connector does) and exposes them as one item
