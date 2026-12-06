@@ -1,0 +1,5 @@
+{
+  "block.universal_inventory_connector.inventory_connector": "З'єднувач інвентарів",
+  "tooltip.universal_inventory_connector.inventory_connector": "Об'єднує сусідні інвентарі (через обрамлення) в один інвентар. Приставте до нього зовнішнє сховище (External Storage / Storage Bus) будь-якого мода.",
+  "chat.universal_inventory_connector.inventory_connector.usage": "Зайнято слотів: %s/%s, інвентарів: %s, типів предметів: %s"
+}

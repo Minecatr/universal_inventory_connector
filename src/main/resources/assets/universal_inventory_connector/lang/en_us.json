@@ -1,0 +1,5 @@
+{
+  "block.universal_inventory_connector.inventory_connector": "Inventory Connector",
+  "tooltip.universal_inventory_connector.inventory_connector": "Merges nearby inventories (through trims) into one inventory. Put a storage mod's External Storage / Storage Bus against it.",
+  "chat.universal_inventory_connector.inventory_connector.usage": "Slots used: %s/%s, inventories: %s, item types: %s"
+}

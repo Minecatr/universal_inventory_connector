@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IHI",
+    "CRC",
+    "IHI"
+  ],
+  "key": {
+    "I": { "tag": "c:ingots/iron" },
+    "H": { "item": "minecraft:hopper" },
+    "C": { "tag": "c:chests/wooden" },
+    "R": { "item": "minecraft:comparator" }
+  },
+  "result": { "id": "universal_inventory_connector:inventory_connector", "count": 1 }
+}

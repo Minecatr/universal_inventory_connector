@@ -1,7 +1,7 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
 license = "${mod_license}"
-issueTrackerURL = "https://github.com/ledokua/ae2_inventory_connector/issues"
+issueTrackerURL = "https://github.com/ledokua/universal_inventory_connector/issues"
 
 [[mods]]
 modId = "${mod_id}"
@@ -29,10 +29,17 @@ ordering = "NONE"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
+modId = "refinedstorage"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
 modId = "ae2"
-type = "required"
-versionRange = "[19.2.0,)"
-ordering = "AFTER"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
