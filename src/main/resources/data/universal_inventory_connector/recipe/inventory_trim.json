@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ISI",
+    "SCS",
+    "ISI"
+  ],
+  "key": {
+    "I": { "tag": "c:ingots/iron" },
+    "S": { "tag": "c:rods/wooden" },
+    "C": { "tag": "c:chests/wooden" }
+  },
+  "result": { "id": "universal_inventory_connector:inventory_trim", "count": 4 }
+}

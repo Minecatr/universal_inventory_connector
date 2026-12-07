@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    { "id": "#toms_storage:trims", "required": false }
+    { "id": "#toms_storage:trims", "required": false },
+    { "id": "universal_inventory_connector:inventory_trim", "required": true }
   ]
 }

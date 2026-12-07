@@ -1,5 +1,6 @@
 {
   "block.universal_inventory_connector.inventory_connector": "Inventory Connector",
   "tooltip.universal_inventory_connector.inventory_connector": "Merges connected inventories into one inventory.",
-  "chat.universal_inventory_connector.inventory_connector.usage": "Slots used: %s/%s, inventories: %s, item types: %s"
+  "chat.universal_inventory_connector.inventory_connector.usage": "Slots used: %s/%s, inventories: %s, item types: %s",
+  "block.universal_inventory_connector.inventory_trim": "Inventory Trim"
 }

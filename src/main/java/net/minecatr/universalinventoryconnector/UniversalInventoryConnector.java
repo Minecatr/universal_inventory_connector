@@ -49,8 +49,19 @@ public class UniversalInventoryConnector {
                     .strength(2.2f, 11f)
                     .requiresCorrectToolForDrops()));
 
-    public static final DeferredItem<BlockItem> INVENTORY_CONNECTOR_ITEM = ITEMS.registerSimpleBlockItem(
-            INVENTORY_CONNECTOR, new Item.Properties());
+    public static final DeferredItem<BlockItem> INVENTORY_CONNECTOR_ITEM = 
+            ITEMS.registerSimpleBlockItem(INVENTORY_CONNECTOR, new Item.Properties());
+    
+    public static final DeferredBlock<Block> INVENTORY_TRIM = BLOCKS.registerSimpleBlock(
+        "inventory_trim",
+        BlockBehaviour.Properties.of()
+                .mapColor(MapColor.METAL)
+                .sound(SoundType.METAL)
+                .strength(1.5f, 6f)
+                .requiresCorrectToolForDrops());
+
+    public static final DeferredItem<BlockItem> INVENTORY_TRIM_ITEM =
+            ITEMS.registerSimpleBlockItem(INVENTORY_TRIM, new Item.Properties());
 
     @SuppressWarnings("DataFlowIssue")
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<InventoryConnectorBlockEntity>> INVENTORY_CONNECTOR_BE = BLOCK_ENTITIES
@@ -91,6 +102,7 @@ public class UniversalInventoryConnector {
     private static void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
             event.accept(INVENTORY_CONNECTOR_ITEM);
+            event.accept(INVENTORY_TRIM_ITEM);
         }
     }
 }
