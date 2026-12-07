@@ -14,9 +14,16 @@ public final class ItemCounter {
         return map.getLong(key);
     }
 
+    /** Adds {@code amount} (negative values subtract). Entries that reach zero are removed. */
     public void add(ItemKey key, long amount) {
-        if (amount > 0) {
-            map.addTo(key, amount);
+        if (amount == 0) {
+            return;
+        }
+        long total = map.getLong(key) + amount;
+        if (total > 0) {
+            map.put(key, total);
+        } else {
+            map.removeLong(key);
         }
     }
 

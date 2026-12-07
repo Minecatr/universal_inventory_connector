@@ -155,18 +155,19 @@ public final class ConnectedInventory {
             if (!what.equals(keys[i])) {
                 continue;
             }
-            // The snapshot may be stale: never extract a slot without checking what is really in it.
             ItemStack inSlot = h.getStackInSlot(i);
             if (!what.matches(inSlot)) {
                 dirty = true;
                 continue;
+            }
+            if (inSlot.getCount() != counts[i]) {
+                dirty = true;
             }
 
             if (simulate) {
                 int inSlotCount = inSlot.getCount();
                 int want = amount - extracted;
                 int got = clamp(h.extractItem(i, want, true).getCount(), want);
-                // Simulating again would return the same thing, so guess for oversized slots (drawers, etc.)
                 if (got == maxStack && want > maxStack && inSlotCount > maxStack) {
                     got = Math.min(inSlotCount, want);
                 }
@@ -190,7 +191,6 @@ public final class ConnectedInventory {
     }
 
     private static int clamp(int got, int requested) {
-        // Broken handlers sometimes return more than asked; never report more than that.
         return Math.min(got, requested);
     }
 

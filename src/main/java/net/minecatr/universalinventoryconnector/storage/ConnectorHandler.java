@@ -110,9 +110,7 @@ public final class ConnectorHandler implements IItemHandler {
             }
             inserted += inv.insert(key, want - inserted, simulate, true);
         }
-        if (!simulate) {
-            inventories.markContentChecked();
-        }
+        inventories.markContentChecked();
         return inserted >= want ? ItemStack.EMPTY : stack.copyWithCount(want - inserted);
     }
 
@@ -135,9 +133,7 @@ public final class ConnectorHandler implements IItemHandler {
             }
             extracted += inv.extract(key, want - extracted, simulate);
         }
-        if (!simulate) {
-            inventories.markContentChecked();
-        }
+        inventories.markContentChecked();
         return extracted <= 0 ? ItemStack.EMPTY : key.toStack(Math.min(extracted, want));
     }
 
